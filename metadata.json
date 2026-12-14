@@ -1,0 +1,6 @@
+{
+  "name": "APR Messenger",
+  "description": "Luxury personal and group messaging app with international OTP login, Royal Gold & Black themes, voice notes, rich media sharing, broadcast, and call/chat history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
